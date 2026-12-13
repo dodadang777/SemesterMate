@@ -25,7 +25,7 @@
 
 GitHub 저장소 루트에 이 폴더의 파일을 올리고 Vercel에서 저장소를 가져옵니다. 프레임워크는 **Other**, 루트는 저장소 루트로 두고 빌드 명령을 비워 정적 사이트로 배포합니다. 배포 후 로그아웃 상태에서 사이트를 열어 세 구역과 예시 계산을 확인합니다.
 
-배포 주소는 Vercel 배포가 끝난 뒤 이곳에 기입합니다.
+[SemesterMate 공개 사이트](https://semestermate.vercel.app)
 
 [Vercel 정적 사이트 설정](https://vercel.com/docs/builds/configure-a-build)
 
