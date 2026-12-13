@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f5f2">
+<title>SemesterMate · 학기 관리</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header class="top"><div class="shell top-inner">
+<a class="brand" href="#dashboard"><span class="mark" aria-hidden="true">S</span>SemesterMate</a>
+<nav aria-label="주 메뉴">
+<a href="#dashboard">대시보드</a><a href="#grades">성적 계산기</a><a href="#planner">과제·시험 플래너</a>
+</nav>
+</div></header>
+<main class="shell" id="main" tabindex="-1">
+<p id="storage-warning" class="warning" role="alert" hidden></p>
+<div id="app"></div>
+<noscript>이 사이트를 이용하려면 JavaScript를 켜 주세요.</noscript>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="announcement" class="sr" role="status" aria-live="polite"></div>
+</body>
+</html>
